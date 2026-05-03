@@ -9,18 +9,19 @@ No trabalho dessa semana vamos alterar o projeto para que a responsividade da ho
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Pedro Miguel Souza Dias
+- Matricula: 907880
+- Proposta de projeto escolhida: A proposta escolhida foi uma rede social para fãs da cantora Sabrina Carpenter!
+- Breve descrição sobre seu projeto: Uma rede social para fãs da cantora Sabrina Carpenter fazerem posts sobre as músicas ou sobre ela, com uma aba apenas para exibir proximos shows da artista, uma aba sobre o site e outra para login e cadastro
 
 ## Print da versão responsiva com Bootstrap [DESKTOP]
 
 <<  COLOQUE A IMAGEM AQUI >>
+![alt text](image-1.png)
 
 ## Print da versão responsiva com Bootstrap [MOBILE] (*)
 
 <<  COLOQUE A IMAGEM AQUI >>
-
+![alt text](image-2.png)
 
 (*) Utilize as ferramentas do desenvolvedor do seu navegador para colocar no modo reponsivo, escolha um celular qualquer e recarregue a página antes de tirar o print. 
